@@ -1,0 +1,17 @@
+{
+  "name": "tst-mutation-testing-coverage-gaps",
+  "displayName": "Measuring Test Suite Strength Beyond Line Coverage with Mutation Testing (Đo lường chất lượng bộ test vượt trên Line Coverage với Mutation Testing)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tst-mutation-testing-coverage-gaps",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Measuring Test Suite Strength Beyond Line Coverage with Mutation Testing | Đo lường chất lượng bộ test vượt trên Line Coverage với Mutation Testing - Đánh giá sức mạnh thực sự",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply tst-mutation-testing-coverage-gaps (Đo lường chất lượng bộ test vượt trên Line Coverage với Mutation Testing) to my current task",
+    "Validate inputs and checklist for tst-mutation-testing-coverage-gaps"
+  ]
+}
